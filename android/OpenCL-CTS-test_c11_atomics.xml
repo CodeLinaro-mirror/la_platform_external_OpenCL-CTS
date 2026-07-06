@@ -72,6 +72,14 @@
     </test>
     <test class="com.android.tradefed.testtype.binary.ExecutableTargetTest">
         <option name="per-binary-timeout" value="10m"/>
+        <option name="test-command-line" key="inclusive_scopes_global_fence" value="CL_WIMPY_MODE=1 /data/nativetest64/unrestricted/OpenCL-CTS/*/OpenCL-CTS-test_c11_atomics inclusive_scopes_global_fence"/>
+    </test>
+    <test class="com.android.tradefed.testtype.binary.ExecutableTargetTest">
+        <option name="per-binary-timeout" value="10m"/>
+        <option name="test-command-line" key="inclusive_scopes_global_op" value="CL_WIMPY_MODE=1 /data/nativetest64/unrestricted/OpenCL-CTS/*/OpenCL-CTS-test_c11_atomics inclusive_scopes_global_op"/>
+    </test>
+    <test class="com.android.tradefed.testtype.binary.ExecutableTargetTest">
+        <option name="per-binary-timeout" value="10m"/>
         <option name="test-command-line" key="svm_atomic_compare_exchange_strong" value="CL_WIMPY_MODE=1 /data/nativetest64/unrestricted/OpenCL-CTS/*/OpenCL-CTS-test_c11_atomics svm_atomic_compare_exchange_strong"/>
     </test>
     <test class="com.android.tradefed.testtype.binary.ExecutableTargetTest">
